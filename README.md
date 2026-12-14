@@ -64,5 +64,105 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Lunar App is a company surfaced via the API Evangelist harvest backlog (source: secondary-market-caplight) and added to the network as a stub for full-pipeline profiling.
-- https://lunar.app
+Lunar App provides a personal finance management platform that helps users track spending, set budgets, and grow savings. The service offers mobile and web applications with features such as expense categorization, goal tracking, and financial insights. It aims to simplify money management for individuals by delivering an intuitive interface and secure data handling.
+
+**Areas:** Finance · PersonalFinance · Budgeting · Savings · MobileApp · Company
+
+## Lunar App on APIs.io
+
+Everything profiled for Lunar App is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lunar-app/](https://apis.io/providers/lunar-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Lunar App API](https://apis.io/apis/lunar-app/lunar-app-api/) — Lunar App provides astronomical and Islamic calendar data via third‑party services but does not expose a public developer API.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Lunar App Domain Security](https://apis.io/security/lunar-app/lunar-app-domain-security/)
+- [Lunar App Vulnerability Disclosure](https://apis.io/security/lunar-app/lunar-app-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Lunar App Plans Pricing](https://apis.io/plans/lunar-app/lunar-app-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://lunar.app)
+- [Pricing](https://www.lunar.app/en/personal/pricing)
+- [Support](https://support.lunar.app/da/)
+- [Blog](https://www.lunar.app/dk/privat/blog)
+- [Security](https://lunar.app/.well-known/vulnerability-disclosure-policy.txt)
+- [Terms of service](https://www.lunar.app/en/personal/terms-and-conditions)
+- [Privacy policy](https://www.lunar.app/en/personal/privacy-policy)
+- [GitHub](https://github.com/lunar)
+- [Status](https://status.lunar.app/)
+
+## API Evangelist rating
+
+**Kin Score 22.3** — emerging · rubric 0.30.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 48.5 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lunar-app/](https://apis.io/providers/lunar-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Lunar App: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lunar-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
